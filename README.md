@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://vitejs.dev/">
-    <img width="200" height="200" hspace="10" src="https://vitejs.dev/logo.svg" alt="vite logo" />
+    <img width="200" height="200" hspace="10" src="docs/assets/vite-logo.svg" alt="vite logo" />
   </a>
   <h1>Vite Image Optimizer</h1>
   <p>
@@ -24,7 +24,7 @@
 - Caching support to avoid re-optimization (optional)
 - Skips processing assets if their optimized size is greater than their original size.
 - Log the optimization stats showing the before and after size difference, ratio and total savings (optional)
-  ![terminal output image](https://images2.imgbox.com/6c/e7/DRpgWUM6_o.png)
+  ![terminal output image](docs/assets/terminal-output-image.png)
 
 ## Motivation
 
